@@ -1,0 +1,381 @@
+/* =============================================
+   style.css - External stylesheet for Study Tracker
+   Author: Ammar
+   Course: Web Development - Mini Project 1
+   
+   This stylesheet uses CSS selectors, the box model,
+   Flexbox for the navbar, and CSS Grid for card layouts.
+   Colors and fonts are kept simple and readable.
+   ============================================= */
+
+
+/* --- Reset & Base Styles --- */
+/* Resetting default margin and padding, using border-box for easier sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Base body styles - setting font family, background color, and text color */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Smooth scrolling when clicking nav links */
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* --- Navigation Bar --- */
+/* Using Flexbox to align the logo and links horizontally */
+#navbar {
+    background-color: #2c3e50;
+    color: white;
+    padding: 14px 0;
+    position: sticky;  /* Keeps navbar visible while scrolling */
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Container inside nav to center content and limit width */
+.nav-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;              /* Flexbox for horizontal layout */
+    justify-content: space-between;  /* Logo on left, links on right */
+    align-items: center;        /* Vertically center items */
+}
+
+/* Logo/brand text styling */
+.nav-logo {
+    color: white;
+    text-decoration: none;
+    font-size: 1.3em;
+    font-weight: bold;
+}
+
+/* Removing bullet points from nav list */
+.nav-links {
+    list-style: none;
+    display: flex;      /* Flexbox to lay links in a row */
+    gap: 25px;          /* Space between each link */
+}
+
+/* Styling individual nav links */
+.nav-links a {
+    color: #ecf0f1;
+    text-decoration: none;
+    font-size: 0.95em;
+    padding: 5px 0;
+    transition: color 0.2s;     /* Smooth color change on hover */
+}
+
+/* Hover effect for nav links - changes to a lighter blue */
+.nav-links a:hover {
+    color: #3498db;
+}
+
+
+/* --- Sections --- */
+/* Common styles for all main sections */
+.section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 50px 20px;
+}
+
+/* Main heading at the top of the page */
+h1 {
+    font-size: 2em;
+    color: #2c3e50;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* Section headings */
+h2 {
+    font-size: 1.6em;
+    color: #2c3e50;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #3498db;   /* Blue underline for visual separation */
+    padding-bottom: 8px;
+}
+
+/* Small description text below section headings */
+.section-desc {
+    color: #666;
+    margin-bottom: 25px;
+    font-size: 0.95em;
+}
+
+
+/* --- Introduction Section --- */
+.intro-content {
+    background-color: white;
+    padding: 25px;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);     /* Subtle shadow for depth */
+    margin-top: 15px;
+}
+
+.intro-text h2 {
+    border-bottom: none;
+    margin-bottom: 12px;
+    font-size: 1.3em;
+}
+
+.intro-text p {
+    margin-bottom: 12px;
+}
+
+
+/* --- Subject Cards Section --- */
+/* Using CSS Grid to create a 2-column layout for subject cards */
+.subjects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);  /* 2 equal columns */
+    gap: 20px;                               /* Space between cards */
+    margin-top: 10px;
+}
+
+/* Individual subject card styling using the box model */
+.subject-card {
+    background-color: white;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    border: 1px solid #e0e0e0;
+    /* The border, padding, and margin demonstrate the box model concept */
+}
+
+/* Card header with colored background */
+.card-header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 15px 20px;
+    display: flex;              /* Flexbox to align title and badge */
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-header h3 {
+    font-size: 1.15em;
+}
+
+/* Small badge/tag in the card header */
+.badge {
+    background-color: #3498db;
+    color: white;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 0.75em;
+}
+
+/* Card body with padding for content */
+.card-body {
+    padding: 18px 20px;
+}
+
+.card-body h4 {
+    color: #2c3e50;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-size: 0.95em;
+}
+
+/* Remove top margin from the first h4 in each card */
+.card-body h4:first-child {
+    margin-top: 0;
+}
+
+.card-body p {
+    font-size: 0.9em;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+
+/* --- Study Evidence Log Section --- */
+/* Each day block has a bottom border to separate days */
+.day-block {
+    margin-bottom: 35px;
+    padding-bottom: 25px;
+    border-bottom: 1px dashed #ccc;
+}
+
+/* Remove border from the last day block */
+.day-block:last-child {
+    border-bottom: none;
+}
+
+/* Day title styling */
+.day-title {
+    color: #2c3e50;
+    font-size: 1.2em;
+    margin-bottom: 15px;
+    padding-left: 10px;
+    border-left: 4px solid #3498db;     /* Blue left border accent */
+}
+
+/* Using CSS Grid for log entries - 3 columns for each day */
+.log-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+/* Individual log entry card */
+.log-entry {
+    background-color: white;
+    padding: 15px;
+    border-radius: 5px;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+/* Subject name label in log entry */
+.log-subject {
+    background-color: #3498db;
+    color: white;
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 3px;
+    font-size: 0.8em;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* Time display */
+.log-time {
+    font-size: 0.8em;
+    color: #888;
+    margin-bottom: 8px;
+}
+
+/* Description text in log entries */
+.log-desc {
+    font-size: 0.85em;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+/* Placeholder box for evidence images */
+/* Students should replace these with actual <img> tags */
+.evidence-placeholder {
+    background-color: #f0f0f0;
+    border: 2px dashed #ccc;
+    border-radius: 4px;
+    padding: 15px;
+    text-align: center;
+    font-size: 0.8em;
+    color: #999;
+}
+
+/* Styling for actual evidence images when added */
+.evidence-placeholder img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 3px;
+    margin-top: 5px;
+}
+
+
+/* --- Progress Summary Section --- */
+.progress-content {
+    margin-top: 20px;
+}
+
+/* Each progress block is a card-like container */
+.progress-block {
+    background-color: white;
+    padding: 20px 25px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.progress-block h3 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+    font-size: 1.1em;
+}
+
+.progress-block p {
+    font-size: 0.9em;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+
+/* --- Footer --- */
+footer {
+    background-color: #2c3e50;
+    color: #aaa;
+    text-align: center;
+    padding: 18px;
+    font-size: 0.85em;
+    margin-top: 20px;
+}
+
+
+/* =============================================
+   Responsive Design - Media Queries
+   Making the page look decent on smaller screens
+   ============================================= */
+
+/* Tablet-ish screens */
+@media (max-width: 900px) {
+
+    /* Change subject cards to single column */
+    .subjects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Change log entries to 2 columns instead of 3 */
+    .log-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile screens */
+@media (max-width: 600px) {
+
+    /* Stack nav links vertically on small screens */
+    .nav-container {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    /* Log entries go to single column on mobile */
+    .log-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Reduce heading sizes */
+    h1 {
+        font-size: 1.5em;
+    }
+
+    h2 {
+        font-size: 1.3em;
+    }
+
+    /* Reduce section padding on mobile */
+    .section {
+        padding: 30px 15px;
+    }
+}

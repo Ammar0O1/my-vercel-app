@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ammar's Study & Revision Tracker</title>
+    <!-- External CSS file linked here -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation bar with links to each section using anchor IDs -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#intro" class="nav-logo">Study Tracker</a>
+            <ul class="nav-links">
+                <li><a href="#intro">About Me</a></li>
+                <li><a href="#subjects">Subjects</a></li>
+                <li><a href="#evidence">Study Log</a></li>
+                <li><a href="#progress">Progress</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main content wrapper -->
+    <main>
+
+        <!-- Section 1: Personal Introduction -->
+        <section id="intro" class="section">
+            <h1>Personal Study & Revision Tracker</h1>
+            <div class="intro-content">
+                <div class="intro-text">
+                    <h2>About Me</h2>
+                    <p>
+                        Hi, I'm <strong>Ammar</strong>, a 3rd year Software Engineering student at the 
+                        University of Kurdistan Hewlêr (UKH). I am currently in Section 2 of the SE program. 
+                        This semester I'm taking several courses including Web Development, Software Testing, 
+                        OS and Special Topics. Outside of academics I enjoy going to the gym, 
+                        gaming, and reading books.
+                    </p>
+                    <p>
+                        This webpage serves as my personal study and revision tracker where I document my 
+                        learning journey across different subjects. I built it using semantic HTML and CSS 
+                        as part of my Web Development coursework.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: List of Subjects -->
+        <section id="subjects" class="section">
+            <h2>Subjects I'm Studying</h2>
+            <p class="section-desc">Below are the main subjects and skills I am currently focusing on this semester.</p>
+
+            <!-- Using CSS Grid to layout subject cards -->
+            <div class="subjects-grid">
+
+                <!-- Subject 1: Web Development -->
+                <article class="subject-card">
+                    <div class="card-header">
+                        <h3>Web Development</h3>
+                        <span class="badge">HTML / CSS</span>
+                    </div>
+                    <div class="card-body">
+                        <h4>What I'm Learning</h4>
+                        <p>
+                            Semantic HTML structure, CSS selectors and properties, the box model, 
+                            Flexbox and Grid layouts, and responsive design techniques.
+                        </p>
+                        <h4>Why I'm Studying It</h4>
+                        <p>
+                            Web development is a core skill for software engineers. Understanding 
+                            how to build and style web pages from scratch helps me create better 
+                            user interfaces and understand how the frontend works.
+                        </p>
+                        <h4>How I Practice</h4>
+                        <p>
+                            I practice by completing lab exercises, building small projects like this 
+                            tracker page, and reviewing CSS concepts through interactive exercises 
+                            and online references like MDN Web Docs.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Subject 2: Java Programming -->
+                <article class="subject-card">
+                    <div class="card-header">
+                        <h3>Java Programming</h3>
+                        <span class="badge">Functional/Spring boot</span>
+                    </div>
+                    <div class="card-body">
+                        <h4>What I'm Learning</h4>
+                        <p>
+                            Object-oriented programming concepts, functional programming with 
+                            libraries like Vavr, domain-driven design patterns, and writing 
+                            clean testable code with proper error handling.
+                        </p>
+                        <h4>Why I'm Studying It</h4>
+                        <p>
+                            Java is one of the most used languages in enterprise software development. 
+                            Learning both spring boot Framework and functional paradigms in Java gives me a strong 
+                            foundation for building robust backend systems.
+                        </p>
+                        <h4>How I Practice</h4>
+                        <p>
+                            I work on coding assignments such as the Fee Calculation Engine and 
+                            digital wallet projects, write unit tests, and push my code to GitHub 
+                            for version control practice.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Subject 3: Software Testing -->
+                <article class="subject-card">
+                    <div class="card-header">
+                        <h3>Software Testing</h3>
+                        <span class="badge">QA / Testing</span>
+                    </div>
+                    <div class="card-body">
+                        <h4>What I'm Learning</h4>
+                        <p>
+                            Different testing techniques like decision tables, boundary value analysis, 
+                            equivalence partitioning, and static testing. Also learning how to write 
+                            effective test cases and analyze code for potential bugs.
+                        </p>
+                        <h4>Why I'm Studying It</h4>
+                        <p>
+                            Testing is essential to delivering quality software. Understanding how to 
+                            systematically find bugs and verify software behavior makes me a better 
+                            developer and helps prevent issues in production.
+                        </p>
+                        <h4>How I Practice</h4>
+                        <p>
+                            I practice by creating decision tables for different scenarios, doing 
+                            static analysis exercises on code snippets, writing test cases for 
+                            Java projects, and completing assignments with my group.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Subject 4: Mobile Development -->
+                <article class="subject-card">
+                    <div class="card-header">
+                        <h3>Mobile Development</h3>
+                        <span class="badge">React Native</span>
+                    </div>
+                    <div class="card-body">
+                        <h4>What I'm Learning</h4>
+                        <p>
+                            Building cross-platform mobile applications using React Native and 
+                            Expo Router, styling with NativeWind (Tailwind for RN), TypeScript 
+                            for type safety, and integrating Firebase for backend services.
+                        </p>
+                        <h4>Why I'm Studying It</h4>
+                        <p>
+                            Mobile apps are everywhere and being able to build them with a single 
+                            codebase for both iOS and Android is a very practical skill that I can 
+                            use for personal and professional projects.
+                        </p>
+                        <h4>How I Practice</h4>
+                        <p>
+                            I build small apps and projects,Lunix Subscription Tracker that uses Firebase Realtime Database. I also troubleshoot 
+                            tooling issues in WebStorm and learn from documentation.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Section 3: Study Evidence Log (3 days, 3+ subjects) -->
+        <section id="evidence" class="section">
+            <h2>Study Activity Log</h2>
+            <p class="section-desc">
+                Here is my study evidence over 3 consecutive days (May 6-8, 2026), showing 
+                actual study activities I performed for at least 3 subjects.
+            </p>
+
+            <!-- Day 1 -->
+            <div class="day-block">
+                <h3 class="day-title">Day 1 — Tuesday, May 6, 2026</h3>
+
+                <div class="log-grid">
+                    <!-- Entry 1 -->
+                    <div class="log-entry">
+                        <div class="log-subject">Web Development</div>
+                        <div class="log-time">2:00 PM - 4:30 PM</div>
+                        <p class="log-desc">
+                            Reviewed CSS Grid and Flexbox concepts. Practiced building layout 
+                            exercises from the lab worksheet. Created a two-column grid layout 
+                            and experimented with gap, align-items, and justify-content properties.
+                        </p>
+                        <!-- Placeholder for evidence image -->
+                        <div class="evidence-placeholder">
+                            <p> Screenshot: CSS Grid layout exercise in VS Code</p>
+                            <img src="images/day1.1.jpg" alt="CSS Grid exercise screenshot">
+                        </div>
+                    </div>
+
+                    <!-- Entry 2 -->
+                    <div class="log-entry">
+                        <div class="log-subject">Java Programming</div>
+                        <div class="log-time">6:00 PM - 8:00 PM</div>
+                        <p class="log-desc">
+                            Worked on the Fee Calculation Engine project. Implemented the service 
+                            layer using Vavr's Either type for error handling. Wrote 3 new unit 
+                            tests for the wallet deposit functionality.
+                        </p>
+                        <div class="evidence-placeholder">
+                            <p> Screenshot: IntelliJ IDEA showing Java test results</p>
+                            <img src="images/day1.2.jpg" alt="Java test results in IntelliJ">
+                        </div>
+                    </div>
+
+                    <!-- Entry 3 -->
+                    <div class="log-entry">
+                        <div class="log-subject">Software Testing</div>
+                        <div class="log-time">9:00 PM - 10:00 PM</div>
+                        <p class="log-desc">
+                            Studied decision table testing technique. Created a decision table 
+                            for a shopping discount scenario with multiple conditions and actions. 
+                            Wrote out the full truth table on paper first then typed it up.
+                        </p>
+                        <div class="evidence-placeholder">
+                            <p>📷 Photo: Handwritten decision table notes</p>
+                            <img src="images/day1.3.jpg" alt="Handwritten decision table">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Day 2 -->
+            <div class="day-block">
+                <h3 class="day-title">Day 2 — Wednesday, May 7, 2026</h3>
+
+                <div class="log-grid">
+                    <div class="log-entry">
+                        <div class="log-subject">Software Testing</div>
+                        <div class="log-time">10:00 AM - 12:00 PM</div>
+                        <p class="log-desc">
+                            Continued working on the decision table assignment. Converted the 
+                            collapsed decision table into a Word document. Also reviewed 
+                            static testing concepts and the TriangleClassifier exercise.
+                        </p>
+                        <div class="evidence-placeholder">
+                            <p>📷 Screenshot: Decision table document in Word</p>
+                            <img src="images/day2.1.jpg" alt="Decision table Word document">
+                        </div>
+                    </div>
+
+                    <div class="log-entry">
+                        <div class="log-subject">Mobile Development</div>
+                        <div class="log-time">2:00 PM - 5:00 PM</div>
+                        <p class="log-desc">
+                            running and testing my react native project which is a react-native based, expo managed, clerk integrated for the authentication, firebase realtime database for the backend, and nativewind for styling.
+                        </p>
+                        <div class="evidence-placeholder">
+                            <p> Local Running of the app</p>
+                            <img src="images/day2.2.jpg" alt="Expo terminal output">
+                        </div>
+                    </div>
+
+                    <div class="log-entry">
+                        <div class="log-subject">Web Development</div>
+                        <div class="log-time">7:00 PM - 9:00 PM</div>
+                        <p class="log-desc">
+                            Started planning and building this study tracker page. Wrote the 
+                            HTML structure with semantic elements (nav, main, section, article, 
+                            footer). Began working on the external CSS stylesheet.
+                        </p>
+                        <div class="evidence-placeholder">
+                            <p>📷 Screenshot: HTML structure of this page in editor</p>
+                            <img src="images/day2.3.jpg" alt="HTML code in editor">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Day 3 -->
+            <div class="day-block">
+                <h3 class="day-title">Day 3 — Thursday, May 8, 2026</h3>
+
+                <div class="log-grid">
+                    <div class="log-entry">
+                        <div class="log-subject">Java Programming</div>
+                        <div class="log-time">11:00 AM - 1:00 PM</div>
+                        <p class="log-desc">
+                            Reviewed functional programming patterns in Java. Practiced using 
+                            flatMap and mapLeft chains with Vavr's Either. Pushed updated code 
+                            to the shared GitHub repository (Gateway-Training).
+                        </p>
+                        <div class="evidence-placeholder">
+                            <p>📷 Screenshot: GitHub commit history</p>
+                            <!-- <img src="images/day3-java.png" alt="GitHub commits"> -->
+                        </div>
+                    </div>
+
+                    <div class="log-entry">
+                        <div class="log-subject">Web Development</div>
+                        <div class="log-time">3:00 PM - 6:00 PM</div>
+                        <p class="log-desc">
+                            Finished styling this tracker page. Applied CSS Grid for the subject 
+                            cards layout, Flexbox for the navigation bar, and added responsive 
+                            media queries. Tested the page on different screen sizes.
+                        </p>
+                        <div class="evidence-placeholder">
+                          <p>🎥 Video: Coding session recording</p>
+                       <video src="images/day2-coding.mp4" controls width="100%"></video>
+                    </div>
+                    </div>
+
+                    <div class="log-entry">
+                        <div class="log-subject">Mobile Development</div>
+                        <div class="log-time">8:00 PM - 9:30 PM</div>
+                        <p class="log-desc">
+                            Read through Expo Router documentation for file-based routing. 
+                            Took digital notes summarizing the layout routes and dynamic 
+                            route segments. Tested navigation between screens in my app.
+                        </p>
+                        <div class="evidence-placeholder">
+                            <p>📷 Photo: Study desk with laptop showing Expo docs</p>
+                            <!-- <img src="images/day3-mobile.jpg" alt="Study desk photo"> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Section 4: Progress Summary -->
+        <section id="progress" class="section">
+            <h2>Progress Summary</h2>
+
+            <div class="progress-content">
+
+                <!-- Most improved -->
+                <div class="progress-block">
+                    <h3> Most Improved Subject</h3>
+                    <p>
+                        <strong>Web Development</strong> has been my most improved area. At the 
+                        start of this semester I only knew basic HTML tags, but now I feel much 
+                        more comfortable with CSS layouts, especially Grid and Flexbox. Building 
+                        this tracker page from scratch was a good test of what I've learned. I 
+                        also got better at using CSS selectors correctly and understanding how 
+                        the box model affects element sizing and spacing.
+                    </p>
+                </div>
+
+                <!-- Challenges -->
+                <div class="progress-block">
+                    <h3> Challenges I Faced</h3>
+                    <p>
+                        The biggest challenge was with <strong>Mobile Development</strong> — 
+                        specifically debugging environment issues. The EPERM error caused by 
+                        OneDrive file locking took a long time to figure out and fix. I also 
+                        struggled with TypeScript typed routes in Expo Router because the 
+                        documentation wasn't always clear.
+                    </p>
+                    <p>
+                        In Software Testing, understanding when to use collapsed vs full truth 
+                        tables in decision tables was confusing at first. I had to redo my 
+                        decision table twice before getting it right.
+                    </p>
+                </div>
+
+                <!-- Future plans -->
+                <div class="progress-block">
+                    <h3> What I Plan to Improve</h3>
+                    <p>
+                        Going forward, I want to get better at <strong>responsive design</strong> — 
+                        making sure my webpages look good on all devices, not just desktop. I also 
+                        want to deepen my understanding of <strong>Java testing</strong> by learning 
+                        more about integration testing and test-driven development (TDD).
+                    </p>
+                    <p>
+                        For Mobile Development, I plan to finish building a complete app with 
+                        proper navigation, authentication, and database integration using 
+                        Firebase. I want to deploy it through EAS Build and actually test it 
+                        on a real device.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer with basic info -->
+    <footer>
+        <p>&copy; 2026 Ammar — UKH Software Engineering | Web Development Mini Project</p>
+    </footer>
+
+</body>
+</html>
